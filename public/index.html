@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pinocchio Workshop 🪵</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav id="navbar">
+    <div class="nav-inner">
+      <span class="logo">🪵 Pinocchio Workshop</span>
+      <ul class="nav-links">
+        <li><a href="#hero">首页</a></li>
+        <li><a href="#story">故事</a></li>
+        <li><a href="#workshop">工坊</a></li>
+        <li><a href="#gallery">画廊</a></li>
+        <li><a href="#contact">联系</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section id="hero">
+    <div class="hero-content">
+      <h1>欢迎来到<br/><span class="highlight">匹诺曹工坊</span></h1>
+      <p>每一块木头都有自己的灵魂，等待被唤醒</p>
+      <button id="hero-btn" class="btn">探索工坊 ✨</button>
+    </div>
+    <div class="hero-puppet" id="puppet">
+      <div class="puppet-head">
+        <div class="hat"></div>
+        <div class="face">
+          <div class="eye left-eye"></div>
+          <div class="eye right-eye"></div>
+          <div class="nose" id="nose"></div>
+          <div class="mouth"></div>
+        </div>
+      </div>
+      <div class="puppet-body">
+        <div class="arm left-arm"></div>
+        <div class="arm right-arm"></div>
+        <div class="leg left-leg"></div>
+        <div class="leg right-leg"></div>
+      </div>
+      <div class="strings">
+        <div class="string s1"></div>
+        <div class="string s2"></div>
+        <div class="string s3"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <h2>📖 匹诺曹的故事</h2>
+    <div class="timeline">
+      <div class="timeline-item" data-step="1">
+        <div class="timeline-icon">🪵</div>
+        <div class="timeline-text">
+          <h3>一块神奇的木头</h3>
+          <p>老木匠杰佩托在工坊里发现了一块会说话的木头，他决定把它雕刻成一个木偶。</p>
+        </div>
+      </div>
+      <div class="timeline-item" data-step="2">
+        <div class="timeline-icon">🧚</div>
+        <div class="timeline-text">
+          <h3>蓝仙女的魔法</h3>
+          <p>善良的蓝仙女赋予了木偶生命，并告诉他：只要诚实善良，就能变成真正的男孩。</p>
+        </div>
+      </div>
+      <div class="timeline-item" data-step="3">
+        <div class="timeline-icon">🌍</div>
+        <div class="timeline-text">
+          <h3>冒险旅程</h3>
+          <p>匹诺曹踏上了充满挑战的旅程，经历了马戏团、鲸鱼肚子等奇妙冒险。</p>
+        </div>
+      </div>
+      <div class="timeline-item" data-step="4">
+        <div class="timeline-icon">👦</div>
+        <div class="timeline-text">
+          <h3>成为真正的男孩</h3>
+          <p>经过种种考验，匹诺曹学会了诚实与勇敢，最终变成了一个真正的男孩。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="workshop">
+    <h2>🔨 杰佩托的工坊</h2>
+    <p class="section-desc">点击工具，看看工坊里有什么</p>
+    <div class="tools-grid">
+      <div class="tool-card" data-tool="chisel">
+        <div class="tool-icon">🪚</div>
+        <h3>雕刻刀</h3>
+        <p>精心雕琢每一个细节</p>
+      </div>
+      <div class="tool-card" data-tool="paint">
+        <div class="tool-icon">🎨</div>
+        <h3>颜料</h3>
+        <p>为木偶涂上生动的色彩</p>
+      </div>
+      <div class="tool-card" data-tool="string">
+        <div class="tool-icon">🧵</div>
+        <h3>丝线</h3>
+        <p>连接木偶的每一个关节</p>
+      </div>
+      <div class="tool-card" data-tool="magic">
+        <div class="tool-icon">✨</div>
+        <h3>魔法粉尘</h3>
+        <p>赋予木偶生命的秘密</p>
+      </div>
+    </div>
+    <div id="tool-message" class="tool-message hidden"></div>
+  </section>
+
+  <section id="gallery">
+    <h2>🖼️ 工坊画廊</h2>
+    <p class="section-desc">匹诺曹世界的精彩瞬间</p>
+    <div class="gallery-grid">
+      <div class="gallery-item" style="--hue: 30">🏠 杰佩托的小屋</div>
+      <div class="gallery-item" style="--hue: 200">🐋 鲸鱼奇遇</div>
+      <div class="gallery-item" style="--hue: 120">🎪 马戏团之夜</div>
+      <div class="gallery-item" style="--hue: 280">🧚 蓝仙女花园</div>
+      <div class="gallery-item" style="--hue: 350">🦊 狐狸与猫</div>
+      <div class="gallery-item" style="--hue: 50">⭐ 许愿星</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>📬 联系工坊</h2>
+    <form id="contact-form">
+      <input type="text" placeholder="你的名字" required aria-label="你的名字" />
+      <input type="email" placeholder="你的邮箱" required aria-label="你的邮箱" />
+      <textarea placeholder="想对匹诺曹说什么？" rows="4" required aria-label="留言内容"></textarea>
+      <button type="submit" class="btn">发送消息 🕊️</button>
+    </form>
+    <div id="form-result" class="hidden"></div>
+  </section>
+
+  <footer>
+    <p>🪵 Pinocchio Workshop &copy; 2026 — 每一块木头都有灵魂</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
