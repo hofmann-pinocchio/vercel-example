@@ -2,6 +2,8 @@
 
 匹诺曹工坊 — 一个以匹诺曹为主题的互动网页。
 
+🔗 在线预览：https://vercel-example-zeta-three.vercel.app/
+
 ## 预览
 
 - 🎭 CSS 绘制的匹诺曹木偶（点击会长鼻子）
